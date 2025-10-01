@@ -1,0 +1,125 @@
+/* Importação das fontes */
+/* 'Playfair Display' para títulos, 'Poppins' para o corpo */
+:root {
+    --primary-color: #FF69B4; /* Rosa Choque/Pink (Hot Pink) */
+    --secondary-color: #A33379; /* Um roxo mais escuro */
+    --font-title: 'Playfair Display', serif;
+    --font-body: 'Poppins', sans-serif;
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: #fce4ec; /* Um rosa bem clarinho */
+}
+
+/* Estilização do cabeçalho (Hero Section) */
+.hero-section {
+    /* Adicione uma imagem de fundo que combine com o tema, se quiser */
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.6)), url('caminho/para/imagem_fundo.jpg');
+    background-size: cover;
+    background-position: center;
+    background-color: var(--secondary-color); /* Fallback de cor */
+    color: white;
+    padding-top: 6rem !important;
+    padding-bottom: 6rem !important;
+}
+
+/* Estilo para fontes customizadas */
+.custom-font-title {
+    font-family: var(--font-title);
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+.custom-font-subtitle {
+    font-family: var(--font-title);
+    font-style: italic;
+    font-weight: 300;
+}
+
+/* Estilização do contador de dias */
+#dias-juntos {
+    color: var(--primary-color);
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Estilização dos cartões de foto */
+.photo-card {
+    /* 1. Base da Polaroid: Fundo branco e borda quadrada */
+    background-color: white; 
+    border: 1px solid #e0e0e0; /* Borda sutil */
+    border-radius: 0; /* Remove o border-radius original para a forma de foto */
+    overflow: hidden;
+
+    /* 2. Sombra e Rotação Simulado o efeito "apoiado" */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    transform: rotate(1deg); /* Leve inclinação padrão */
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.2); /* Sombra mais destacada */
+}
+
+/* Efeito Hover (opcional, mas legal para dar vida) */
+.photo-card:hover {
+    transform: rotate(0deg) scale(1.03); /* Endireita e aumenta um pouco */
+    box-shadow: 8px 8px 20px rgba(0, 0, 0, 0.4); 
+}
+
+/* Garantir que a imagem ocupe o espaço corretamente */
+.photo-img {
+    height: 250px; 
+    object-fit: cover;
+    /* Adiciona uma pequena borda para separar a foto da "moldura" inferior */
+    border-bottom: 5px solid white;
+}
+
+/* 3. Ajustando o corpo do Card (a área inferior para o texto) */
+.photo-card .card-body {
+    /* Padding maior na parte inferior para a moldura "grossa" da Polaroid */
+    padding-top: 0.5rem; 
+    padding-bottom: 2rem; /* Aumenta a altura da moldura inferior */
+    text-align: center;
+}
+
+/* Opcional: Estilize os textos para parecerem "escritos à mão" (se usar fonte) */
+.photo-card .card-text {
+  font-family: "Caveat", cursive;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+.polaroid-rotacao-1 { transform: rotate(-3deg); }
+.polaroid-rotacao-3 { transform: rotate(5deg); }
+.polaroid-rotacao-2 { transform: rotate(-1deg); }
+
+/* Estilização da Seção de Dedicatória */
+.dedication-section {
+    /* Centraliza a seção e dá um espaço extra */
+    margin-top: 5rem !important;
+    margin-bottom: 5rem !important;
+}
+
+.dedication-box {
+    /* Aparência de um bloco de nota ou carta */
+    max-width: 750px; /* Limita a largura para melhor leitura */
+    background-color: #ffffff; /* Fundo branco puro */
+    border: 3px solid var(--primary-color); /* Borda rosa (Hot Pink) */
+    border-radius: 20px;
+    
+    /* Sombra suave e ligeiramente levantada */
+    box-shadow: 0 10px 25px rgba(255, 105, 180, 0.2); 
+}
+
+.dedication-quote {
+    /* Estilo para a mensagem principal */
+    font-size: 1.25rem;
+    color: #444;
+    line-height: 1.8;
+    font-family: var(--font-body); /* Mantém a fonte do corpo */
+}
+
+.dedication-signature {
+    /* Estilo para a assinatura */
+    font-style: italic;
+    margin-top: 1.5rem;
+    font-size: 1rem;
+    color: var(--secondary-color); /* Cor de destaque (Roxo escuro) */
+}
