@@ -31,3 +31,21 @@ atualizarContador();
 
 // Define um intervalo para rodar a cada 1 hora para manter o contador atualizado
 setInterval(atualizarContador, 1000 * 60 * 60);
+
+document.addEventListener('DOMContentLoaded', function () {
+    const imageModal = new bootstrap.Modal(document.getElementById('photoModal'));
+    const modalImage = document.getElementById('modalImage');
+    const modalCaption = document.getElementById('modalCaption');
+
+    document.querySelectorAll('.photo-card img').forEach(img => {
+        img.addEventListener('click', function () {
+            const cardBody = this.nextElementSibling;
+            const captionText = cardBody.querySelector('.card-text').textContent;
+
+            modalImage.src = this.src;
+            modalCaption.textContent = captionText;
+
+            imageModal.show();
+        });
+    });
+});
