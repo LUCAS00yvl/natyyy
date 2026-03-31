@@ -14,14 +14,19 @@ body {
 
 /* Estilização do cabeçalho (Hero Section) */
 .hero-section {
-    /* Adicione uma imagem de fundo que combine com o tema, se quiser */
-    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.6)), url('caminho/para/imagem_fundo.jpg');
-    background-size: cover;
-    background-position: center;
-    background-color: var(--secondary-color); /* Fallback de cor */
+    background: linear-gradient(-45deg, #FF69B4, #A33379, #ff9a9e, #fecfef);
+    background-size: 400% 400%;
+    animation: gradientBG 15s ease infinite;
     color: white;
-    padding-top: 6rem !important;
-    padding-bottom: 6rem !important;
+    padding-top: 8rem !important;
+    padding-bottom: 8rem !important;
+    border-bottom: 5px solid var(--secondary-color);
+}
+
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
 }
 
 /* Estilo para fontes customizadas */
